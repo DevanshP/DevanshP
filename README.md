@@ -1,18 +1,65 @@
-# 💫 About Me:
-💻 Full Stack Developer with 2.5+ years building enterprise-scale web and AI applications at Tata Consultancy Services<br>🎯 Currently building a production AI Learning Coach serving 100,000+ users — owning the Django REST Framework API layer, JWT authentication, LangChain prompt pipelines, and Angular frontend integration<br>⚡ Previously architected a Python/Django + Angular 18 platform onboarding 500+ employees annually, and led an Angular 6→18 migration improving performance and reducing technical debt<br>🛠️ Backend: Python · Django · Django REST Framework · FastAPI · REST APIs · PostgreSQL<br>🎨 Frontend: Angular · TypeScript · React · JavaScript (ES6+)<br>🤖 AI/LLM: LangChain · RAG · FAISS · OpenAI API · Prompt Engineering<br>🔧 DevOps: Docker · CI/CD (GitHub Actions) · Git · Agile/Scrum
+# Hi, I'm Devansh Pandey 👋
 
+**Python Backend & GenAI Engineer** · SDE-1 at Brandsmashers Tech LLP, Bhopal · 2 years 10 months of experience
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/devansh-pandey-59647718a/) 
+I build secure REST APIs and LLM-powered features: Django, Django REST Framework, Frappe and FastAPI on the backend, PostgreSQL and MariaDB for data, and RAG pipelines with LangChain, FAISS and the OpenAI API. I also have hands-on Angular and TypeScript experience, so I can work across the AI, backend and frontend layers.
 
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![GraphQL](https://img.shields.io/badge/-GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Angular](https://img.shields.io/badge/angular-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![RxJS](https://img.shields.io/badge/rxjs-%23B7178C.svg?style=for-the-badge&logo=reactivex&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-%23FE4B4B.svg?style=for-the-badge&logo=streamlit&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![Jenkins](https://img.shields.io/badge/jenkins-%232C5263.svg?style=for-the-badge&logo=jenkins&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Sketch](https://img.shields.io/badge/Sketch-FFB387?style=for-the-badge&logo=sketch&logoColor=black) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![GitLab CI](https://img.shields.io/badge/gitlab%20CI-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Jest](https://img.shields.io/badge/-jest-%23C21325?style=for-the-badge&logo=jest&logoColor=white) ![Jasmine](https://img.shields.io/badge/-Jasmine-%238A4182?style=for-the-badge&logo=Jasmine&logoColor=white) ![Swagger](https://img.shields.io/badge/-Swagger-%23Clojure?style=for-the-badge&logo=swagger&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=DevanshP&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=DevanshP&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=DevanshP&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+## 💼 Experience
 
----
-[![](https://komarev.com/ghpvc/?username=DevanshP&icon=0&color=0)](https://visitcount.itsvg.in)
+**SDE-1 (Python Backend), Brandsmashers Tech LLP, Bhopal** · Nov 2026 - Present
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+• OpenAgriNet (OAN) Development Agent Services: Python backend modules and REST APIs in a Frappe app for a national digital agriculture platform, with JWT authentication and region-scoped role-based access control.
+
+• Stack: Python, Frappe, MariaDB, REST APIs, JWT, Docker
+
+**Software Engineer (Backend / AI Applications), Tata Consultancy Services, Indore** · Feb 2024 - Nov 2026
+
+• **Learning Coach** (enterprise AI application for AI-driven interviews): Django REST Framework APIs, PostgreSQL schemas for multi-turn conversations, OpenAI API through LangChain, a RAG pipeline with document chunking, embeddings and FAISS search, tool-calling agent workflows, prompt injection mitigation, Docker and CI/CD.
+
+• **Health Insurance Scheme (HIS):** Python/Django REST APIs, plus an OpenAI-powered chatbot for user queries using RAG, and the frontend components that consume the APIs.
+
+• **Email Selection and TCS Softmart:** Angular 18 frontend integrated with Django REST APIs (CSRF protection, secure login), and contributed to the Angular 6 to Angular 18 migration.
+
+## 🚀 Projects
+
+| Project | What it is | Tech |
+| --- | --- | --- |
+| [Blood Work Analyzer](https://github.com/DevanshP/Bloodwork_Project) ([live demo](https://bloodworkproject-uospq4tbyirytpzhwy4jvx.streamlit.app/)) | GenAI health assistant: reads blood test reports, extracts abnormal values, writes a plain-language summary and suggests an Indian diet plan | Python, LangChain, Google Gemini/Gemma, Streamlit |
+| [Django REST APIs Development](https://github.com/DevanshP/Django_REST_APIS_Development-) | REST API practice project with nested serializers, pagination, students, employees and blogs APIs | Python, Django, DRF |
+| [URL Shortener](https://github.com/DevanshP/URL_Shortner) | URL shortener API with models, serializers, views and random short-code generation | Python, Django, DRF |
+| [Movie Recommender System](https://github.com/DevanshP/Movie-Recommender-System) | Content-based movie recommender using similarity between items | Python, Machine Learning, Jupyter |
+| [Chrome Weather Extension](https://github.com/DevanshP/Chome-Weather-Extension) | Chrome extension that shows weather for any city using a weather API | JavaScript, JSON, CSS |
+| [COVID-19 Web Application](https://github.com/DevanshP/COVID-19-Web-Application) | Web app to track COVID-19 cases and related information | HTML, CSS, JavaScript, Bootstrap, PHP, MySQL |
+
+## 🧠 Data Structures & Algorithms
+
+I practice DSA in C++ and keep my work in public:
+
+| Repo | What it has |
+| --- | --- |
+| [LeetcodeSolutions](https://github.com/DevanshP/LeetcodeSolutions) | My solutions to LeetCode problems |
+| [DSA](https://github.com/DevanshP/DSA) | Data structures and algorithms in C++ |
+| [DSA-Basic](https://github.com/DevanshP/DSA-Basic) | Foundational programs on data structures and algorithms |
+
+## 🛠️ Tech Stack
+
+| Area | Tools |
+| --- | --- |
+| Languages | Python, TypeScript, JavaScript, C++, SQL |
+| Backend | Django, Django REST Framework, Frappe, FastAPI, REST API design, JWT, RBAC |
+| GenAI | OpenAI API, LangChain, RAG, FAISS, embeddings, prompt engineering, tool calling, prompt injection mitigation |
+| Databases | PostgreSQL, MariaDB |
+| Frontend | Angular, TypeScript, JavaScript |
+| DevOps & Testing | Docker, CI/CD, GitHub Actions, Git, pytest, Postman |
+
+## 🎓 Education & Certifications
+
+• MCA, Chandigarh University (2021 - 2023)
+
+• BCA, Panjab University, Chandigarh (2018 - 2021)
+
+• [Claude Certified Developer - Foundations](https://drive.google.com/file/d/19p3SfvPs2W7WRKrcgNVUymymIs4jXkHC/view)
+
+## 🌐 Connect
+
+[LinkedIn](https://www.linkedin.com/in/devansh-pandey-59647718a/)
